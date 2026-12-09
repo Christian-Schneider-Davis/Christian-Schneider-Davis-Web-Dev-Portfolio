@@ -52,10 +52,10 @@ const PROJECTS = [
     video: 'gallery/project-1.mp4',
   },
     {
-    name: 'Local Barber Shop Website',
+    name: 'Wedding Videography Website',
     category: 'E-Commerce',
     year: 'Aug. 2026',
-    url: 'https://www.vinzbarbershopbcn.com/',
+    url: 'https://www.eontvweddings.com/',
     static: 'gallery/project-2.png',
     video: 'gallery/project-2.mp4',
   },
